@@ -1,8 +1,8 @@
 {
   "version": "2.14.8",
   "downloadUrl": "https://github.com/barikel/Bot-Releases/releases/download/v2.14.8/AuthorizedWebView2Rpa-2.14.8-win-x64.zip",
-  "sha256": "75ceb6a9f30937685a00f005aee5a126fa9b390ad2ee7bc98c26bb4596c0374c",
-  "fileSize": 394005430,
+  "sha256": "a6c3b60d039973f24e21f2b6ee3a4c4a9745c2c7c9ed3ad482b249d255cef41c",
+  "fileSize": 394003112,
   "mandatory": false,
   "mainExecutable": "AuthorizedWebView2Rpa.exe",
   "releaseNotes": [
